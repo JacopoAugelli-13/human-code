@@ -1,0 +1,348 @@
+1° lista della spesa
+
+1. mentre gioco mi accorgo che ho fame
+2. metto il gioco in pausa
+3. mi alzo dalla sedia
+4. apro la porta di camera
+5. mi incammino verso la cucina
+6. apro il frigo
+
+controllare che ci sia qualche snack e qualcosa da bere
+CERCO FINCHE' NON SVUOTO COMPLETAMENTE IL FRIGO
+
+7.1 "se li trovo mangio e bevo e sono contento"
+7.2 "se non lo trovo vado al supermercato"
+
+7.3 è uno snack? -> lo prendo 
+7.4 è una bevanda dolce? -> lo prendo
+7.5 è una verdura? -> lo rimetto a posto
+7.6 è acqua? -> lo rimetto a posto
+
+trovati? = no!
+
+8. decido di andare al supermercato
+9. mi incammino verso mia mamma in camera sua
+10. pro la porta di camera
+11. chiedo a mia mamma se 10€ da prestarmi
+12. lei apre il portafoglio e mi da 10€
+13. mamma mi chiede di comprare anche il latte per casa e le crocchette per il cane Ricky
+14. esco fuori da camera
+15. vado verso camera mia
+16. mi cambio i vestiti per uscire
+17. prendo le chiavi per uscire
+18. esco e vado al supermercato
+19. cammino per 5 minuti e arrivo
+20. entro al supermercato
+21. leggo la lista della spesa
+21.1 1L di latte, una confezione da 1KG di crocchette per il cane, degli snack e una fanta
+
+22. prendo dagli scaffali quello che serve per la casa
+23. poi mi dirigo verso il reparto dolciumi
+
+PER OGNI DOLCE CHE PRENDO HO MENO SOLDI DISPONIBILI PER IL PROSSIMO = 6€ disponibili
+
+23.1 vedo una tavoletta di cioccolato -> la prendo? = -2€
+23.2 vedo un sacchetto di caramelle -> lo prendo? = -1.50€
+23.3 vedo una fanta -> la prendo? = -1.50€
+23.4 vedo un kinder bueno -> lo prendo? = -2€
+
+SE I SOLDI MI BASTANO POSSO PRENDERE TUTTO, "ALTRIMENTI LASCIO UN OGGETTO"
+
+24. ho preso quello che mi serve e mi dirigo alla cassa
+25. poggio tutto sulla cassa a scorrimento
+26. totale da pagare 11€
+27. vedo che non ho tutti i soldi per pagare tutto
+28. devo scegliere cosa lasciare
+29. pesco un oggetto tra tutto
+
+30. se esce uno snack o una bevanda zuccherina lo scarto, 
+31. se esce un cibo per casa ritorno al numero (30)
+
+è uscito il latte -> ritorno indietro
+è uscito il kinder bueno -> lo lascio in cassa
+
+32. pago tutto
+33. ringrazio e torno a casa 
+34. apro la porta di casa 
+35. do tutto alla mamma
+36. lei mi dice di essersi dimenticata di un coupon di sconto da darmi che scadeva oggi
+37. io rimango triste e torno in camera con gli snack = "FINE"
+
+
+2° Aprire un pacchetto di figurine
+
+1. oggi ho comprato un box da 10 bustine di carte pokemon
+2. l'obiettivo è trovare "la Full art" di blastoise da mettere nel l'album personalizzato
+3. vado a prendere lo zaino
+4. apro la tasca grande
+5. prendo il box
+6. vado sulla scrivania
+7. mi siedo
+8. prendo l'album e il portacarte
+9. inizio ad aprire il box
+10. apro i pacchetti e mi organizzo le figurine nuove nell'album
+11. le doppione le nel portacarte per gli scambi
+12. proseguo con il prossimo pacchetto
+
+controllare ogni figurina pur di trovare la carta da me desiderata
+
+RIPETO FINCHE' NON FINISCO LE BUSTINE 
+
+"se trovo un carta nuova vado al punto (10) e poi al (12)",
+"se trovo una doppione vado al punto (11) e poi (12)"
+
+è uscita una carta rara ma doppione -> (11 -> 12)
+è uscita una carta comune e doppione -> (11 -> 12)
+è uscita una carta olo nuova -> (10 -> 12)
+è uscita una reverse nuova -> (10 -> 12)
+
+
+3° Scegliere cosa guardare su netflix
+
+assunzioni:
+ -ho netflix sulla tv
+ -sono davanti alla tv
+
+
+1. apro netflix
+2. vado tra i consigliati
+
+    Per ogni video tra i consigliati leggo la bio:
+        se mi piace = "guardo il trailer"
+        ALTRIMENTI = SKIPPO! -> torno al punto (2)
+
+        per ogni video che guardo il trailer do un voto:
+            se è maggiore di 7 = "lo metto nei salvati"
+            se è minore di 7 = Vado avanti! -> torno al punto (2)
+
+            in conclusione scelgo il film con il voto più alto e me lo guardo subito = "FINE"
+
+
+
+4° Preparare le lasagne alla bolognese
+
+assunzioni:
+  -lista degli ingredienti
+  -strumenti da lavoro
+  -ricetta
+
+1. leggo la ricetta del ragù
+2. preparo gli strumenti da cucina
+3. seguo il procedimento della ricetta fase per fase: 
+
+    Per ogni fase del procedimento continuo con il punto (3)
+    - soffriggere S.C.C (sedano, carote, cipolla)
+    - aggiungere la carne e farla soffriggere
+    - aggiungere il concentrato di pomodoro e mischiare
+    - aggungere il vino rosso e far evaporare
+    - aggiungere il pomodoro, sale, noce moscata e far cuocere 2 ore
+
+4. leggo la ricetta della besciamella
+5. preparo gli strumenti da cucina
+6. seguo il procedimento della ricetta fase per fase:
+
+    Per ogni fase del procedimento continuo con il punto (6)
+    -faccio sobbolire il latte
+    - preparo il roux 
+    - aggiungo in 3 volte il latte al roux e mischio piano piano
+    - appena mischiato tutto lascio addensare a fuoco lento
+    - appena si addensa togliere dal fuoco e far freddare
+
+7. cuocio la pasta per lasagna
+8. preparo una ciotola con acqua e ghiaccio
+9. appena cotta la metto subito all'interno per bloccare la cottura
+10. lascio freddare
+11. inizio ad assemblare la lasagna
+
+    seguo in ordine i passaggi della costruzione della lasagna
+    quando finisco l'ordine "RIPETO" per 3-4 volte
+    
+    11.1 metto uno strato di besciamella sotto
+    11.2 appoggio uno strato di pasta sopra
+    11.3 metto un abbondante strato di ragu sopra la pasta
+
+12. finito di riempire la teglia la metto in frigo
+13. domani la cuocio = "FINE"
+
+
+5° Comprare qualcosa su amazon 
+
+assunzioni:
+- essere seduto sul divano
+- avere davanti amazon aperto
+- compleanno di Silvia 15 dicembre
+- budget 30€
+
+1. inizio a cercare un regalo
+2. creo una lista di cosa potrei regalare
+
+    2.1 lista creata
+        - Lampada da tavolo
+        - Penna stilografica
+        - Libro classico
+
+    2.2 per ogni oggetto scritto controllare la data di spedizione e il prezzo
+    2.3 se coincide comprare l'oggetto = "FINE"
+    2.4 "ALTRIMENTI" cancella dalla lista
+
+3. inizio a seguire la lista
+4. cerco il primo/ prossimo oggetto segnato
+    
+    4.1 Lampada da tavolo 15€ = prezzo giusto ✔️
+    4.2 Giorno di spedizione 18 dicembre = spedizione sbagliata ✖️
+        Ritorno al punto "2.4"
+
+    4.3 Penna stilografica 32€ = prezzo sbagliato ✖️
+    4.4 giorno di spedizione 13 dicembre = spedizione giusta ✔️
+    ritorno al punto 2.4
+
+    4.5 libro classico 20€ = prezzo giusto ✔️
+    4.6 Giorno di spedizione 14 dicembre = spedizone giusta ✔️
+    ritorno al punto 2.3
+
+
+6° Ordinare una pizza
+
+1. visto che sono al pc fammi dare un occhio su delivero
+2. ordinerò la pizza dove sempre
+3. riguardo tutti il menù
+4. ciò voglia di una cotto e funghi
+
+    trovare la cotto e funghi
+    "FINCHE NON ESCE LA COTTO E FUNGHI CONTINUO A LEGGERE AD ESCLUSIONE FINO ALL'ULTIMA PIZZA"
+
+    4.1 è una margherita? = vado avanti ✖️
+    4.2 è una diavola? = vado avanti ✖️
+    4.3 è una cotto e funghi? = la ordino ✔️ -> "FINE"
+
+
+7° Scansionare un documento su più fogli fronte-retro 
+
+assunzioni:
+- pratica formato A4 (6 fogli)
+- una stampante
+
+1. preparò tutti i fogli per eseguire la Scansionare
+2. creo una cartella sul PC
+3. la rinomino per identificarla subito
+
+    3.1 Per ogni foglio fare una copia del fronte e una copia del retro e caricarla nella cartella creata,
+    "FINCHE NON SONO STATI FOTOCOPIATI TUTTI I FOGLI CONTINUO" -> "FINE"
+
+4. mi avvicino alla fotocopiatrice
+5. la apro e posiziono il prossimo foglio
+
+    5.1 copio il fronte
+    5.2 copio il retro -> torno al punto 3.1
+
+8° Contare i posti a tavola di 2 in 2
+
+1. imposto un contatore = 0
+2. parto dal primo posto a tavola
+3. finchè ci sono posti da contare:
+
+    3.1 conta 2 posti
+    3.2 aggiungi 2 al contatore
+
+4. se rimane 1 al posto non contato:
+
+    4.1 aggiungo 1 al contatore
+
+5. se il contatore = numero persone -> giusto
+   se il contatore < numero persone -> manca un posto
+   se il contatore > numero persone -> ci sono più posti
+
+
+9° Caricare una foto su instagram
+
+1. apro la galleria 
+2. seleziona una foto
+3. se non ti piace:
+
+    3.1 scegli un'altra foto
+
+4. apllico un filtro
+5. se il filtro non mi convince:
+
+    5.1 lo cambio
+
+6. scrivo una descrizione
+7. Pubblico = "FINE"
+
+10° Attraversare la strada
+
+1. vado al bordo della strada
+2. guardo a sinistra
+3. guardo a destra 
+4. se passano macchina:
+
+    4.1 aspetta 
+    4.2 torna al punto 2
+
+5. se non arrivano macchine:
+
+    5.1 attraverso
+
+6. durante l'attraversamento
+
+    6.1 continuo a controllare -> "FINE"
+
+
+11° Gioco del blackjack
+
+1. Set-up iniziale
+
+    - Il giocatore inserisce la puntata
+    - Distribuisci 2 carte al giocatore
+    - Distribuisci 2 carte al banco (1 coperta, 1 scoperta)
+2. Turno del giocatore
+3. Calcolo il punteggio del giocatore
+4. Finché il giocatore non ha sballato:
+    4.1 Chiedo: “Vuoi un’altra carta?”
+    4.2 Se sì = Dai una carta
+
+5. Aggiorno il punteggio:
+
+    5.1 Se punteggio > 21 -> giocatore perde
+    5.2 Se NO = termina turno
+
+6. Turno del banco
+7. Scopro la carta coperta del banco
+8. Calcola il punteggio del banco
+9. Finché punteggio < 17:
+
+   9.1 Dai una carta al banco
+
+10. Aggiorno punteggio:
+
+    10.1 Risultato finale:
+
+        10.11 Se giocatore ha sballato -> perde
+        10.12 Se banco sballa -> giocatore vince
+
+        "ALTRIMENTI":
+
+        10.13 Se punteggio giocatore > banco -> vince
+        10.14 Se punteggio giocatore < banco -> perde
+        10.15 Se uguali -> pareggio = "FINE"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
